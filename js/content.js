@@ -6,8 +6,8 @@ window.SITE_CONTENT = {
   profile: {
     name: "Minwoo Son",
     email: "minwoo.son@yahoo.com",
-    // Replace with your exact GitHub profile URL (e.g. "https://github.com/your-username")
-    github: "https://github.com",
+    // GitHub profile URL
+    github: "https://github.com/or-minwoo-son",
 
     // Short bio shown on the Homepage (supports simple HTML links)
     homeBio: [
@@ -57,7 +57,7 @@ window.SITE_CONTENT = {
       title: "Personal Website & Essay Archive",
       year: "2026",
       description: "A lightweight, zero-dependency personal site built with clean HTML, CSS, and Markdown essays hosted on GitHub Pages.",
-      url: "https://github.com",
+      url: "https://github.com/or-minwoo-son/or-minwoo-son.github.io",
       featured: true
     },
     {
