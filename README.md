@@ -1,32 +1,26 @@
 # Personal Website — Minwoo Son
 
-A clean, minimal personal website with separate **Home**, **Essays**, **Projects**, and **About** pages, powered by plain HTML, CSS, JavaScript, and Markdown essays — ready for **GitHub Pages** with zero build dependencies.
+Live at **https://or-minwoo-son.github.io/**
 
-## Structure
+A clean, minimal personal website with separate **Home**, **Essays** (with automatic category filtering), **Projects**, and **About** pages — powered by plain HTML, CSS, JavaScript, and Markdown essays on **GitHub Pages** with zero build dependencies.
 
-- `index.html` — Short homepage bio, recent essays, and highlighted projects
-- `essays.html` — Chronological essay archive grouped by year
-- `essay.html` — Clean reader page that renders `essays/<slug>.md`
-- `projects.html` — Full projects showcase
-- `about.html` — Expanded background, "What I'm Doing Now", and contact links
-- `js/content.js` — Single configuration file for your bio, links, essays list, and projects
-- `essays/*.md` — Your essays written in plain Markdown
+## Documentation
 
-## How to Add a New Essay
+Read **[GUIDE.md](GUIDE.md)** for the full owner's manual covering:
+- How automatic **Categories** and the category filter menu work
+- How to add, edit, format, and remove **Essays**
+- How to manage **Projects** and choose **Selected Projects** (`featured: true`)
+- How to customize your **Homepage bio** and **About** page
+- How to preview locally and publish updates live
 
-### Option A: One command locally
-```bash
-python3 new_essay.py "My New Essay Title" "A one-line summary of the essay."
-```
-Then write your essay in `essays/my-new-essay-title.md`, commit, and push!
-
-### Option B: Manually (or directly on GitHub.com)
-1. Create a new `.md` file in `essays/` (for example, `essays/on-learning.md`).
-2. Add an entry at the top of `essays: [...]` in `js/content.js`.
-
-## Preview Locally
+## Quick Start: Add a New Essay
 
 ```bash
-python3 -m http.server 8000
+python3 new_essay.py "My New Essay Title" "Category Name" "A one-line summary."
 ```
-Then open `http://localhost:8000`.
+Then write your essay in `essays/my-new-essay-title.md` and push:
+```bash
+git add .
+git commit -m "Add new essay"
+git push
+```

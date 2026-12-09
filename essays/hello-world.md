@@ -1,6 +1,7 @@
 ---
 title: Why I Started Writing Here
 date: 2026-12-08
+category: Reflections
 summary: Having a quiet, permanent place on the web to think out loud and share occasional essays.
 ---
 

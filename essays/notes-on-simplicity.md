@@ -1,6 +1,7 @@
 ---
 title: Notes on Keeping Things Simple
 date: 2026-11-20
+category: Craft
 summary: Why clear navigation, plain text, and fewer moving parts age better than complex systems.
 ---
 

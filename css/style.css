@@ -252,6 +252,82 @@ p {
 }
 
 /* --------------------------------------------------------------------------
+   Category Filter Menu & Badges
+   -------------------------------------------------------------------------- */
+
+.category-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 2.15rem;
+}
+
+.category-menu:empty {
+  display: none;
+}
+
+.category-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.2;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.category-btn:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+  background-color: var(--bg-subtle);
+}
+
+.category-btn.active {
+  background-color: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+  font-weight: 500;
+}
+
+.category-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  opacity: 0.72;
+}
+
+.essay-title-line {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.category-tag {
+  font-size: 0.75rem;
+  font-weight: 450;
+  color: var(--text-muted);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border);
+  padding: 0.08rem 0.48rem;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+a.category-tag:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
    Essay Lists (Homepage & Archive)
    -------------------------------------------------------------------------- */
 

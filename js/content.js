@@ -35,18 +35,22 @@ window.SITE_CONTENT = {
     ]
   },
 
-  // Essays list (newest first). Each slug matches essays/<slug>.md
+  // Essays list. Sorted automatically from latest to oldest.
+  // Categories are created automatically when you type a new category name,
+  // and grouped automatically when you reuse an existing category name.
   essays: [
     {
       slug: "hello-world",
       title: "Why I Started Writing Here",
       date: "2026-12-08",
+      category: "Reflections",
       summary: "Having a quiet, permanent place on the web to think out loud and share occasional essays."
     },
     {
       slug: "notes-on-simplicity",
       title: "Notes on Keeping Things Simple",
       date: "2026-11-20",
+      category: "Craft",
       summary: "Why clear navigation, plain text, and fewer moving parts age better than complex systems."
     }
   ],
